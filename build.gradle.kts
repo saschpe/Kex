@@ -1,5 +1,5 @@
 plugins {
-    kotlin("multiplatform") version "2.4.21" apply false
+    kotlin("multiplatform") version "2.5.0" apply false
     id("com.android.kotlin.multiplatform.library") version "9.5.3" apply false
     id("com.diffplug.spotless") version "8.12.0"
     id("com.github.ben-manes.versions") version "0.67.0"
