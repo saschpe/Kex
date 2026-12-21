@@ -22,7 +22,7 @@ kotlin {
     watchosArm64()
 
     sourceSets {
-        commonMain.dependencies { implementation("io.ktor:ktor-io:3.6.2") }
+        commonMain.dependencies { implementation("io.ktor:ktor-io:3.6.3") }
         commonTest.dependencies { implementation(kotlin("test")) }
     }
 }
